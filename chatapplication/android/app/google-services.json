@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350880607426",
+    "project_id": "chatapplication-5eca4",
+    "storage_bucket": "chatapplication-5eca4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350880607426:android:6d7fe3887ae09646a19f5b",
+        "android_client_info": {
+          "package_name": "com.example.chatapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZeobrQfSA0RuJ_hI0W8i69azQOwikGSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
